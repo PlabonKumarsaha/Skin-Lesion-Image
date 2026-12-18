@@ -36,3 +36,9 @@ docs/*.docx
 # manuscript drafts stay private until submission
 paper/*.docx
 paper/manuscript.md
+
+# Systematic review: files holding publisher abstracts stay local
+docs/sr/records_raw.csv
+docs/sr/records.csv
+docs/sr/conflicts.csv
+docs/sr/screen_ta_*.jsonl
