@@ -1,6 +1,6 @@
 # Project Summary
 
-**Status (2026-10-17, 22:30):** All experiments done except the Derm1M contamination search (needs your HF access). First full manuscript draft written (Word, CIBM format), kept local. Next: your author details, reference verification, Derm1M check.
+**Status (2026-12-20):** Systematic review done (docs/sr/synthesis.md). Next: research proposal (classifier + grounded chatbot + user study), three rounds of simulated Q1 review, Word version. Manuscript draft on hold pending the new angle.
 
 ## What we're doing
 
@@ -63,3 +63,4 @@ Estimated time: about 2.5–3 months part-time to a submittable draft.
 | 2026-10-17 15:00 | E4 complete. Concept detection does NOT drop on Fitzpatrick V–VI (image-text models, SkinCon-DDI), so H4 is unsupported; the dark-skin drop is in diagnosis. Subgroups: age <40 hardest (HAM 0.78, BCN 0.70); palms/soles hardest site (BCN 0.654); sex gap ≤ 0.04. External checks: no BCN/PAD↔HAM duplicates; SCC exclusion changes AUROC ≤ 0.003. Blurred-image control for the VLMs running. |
 | 2026-10-17 16:15 | **E2 controls complete (blurred-image test).** Qwen2.5-VL: after blurring away all lesion structure, 79% of cited features and 93% of diagnoses unchanged (says melanoma 96% vs 95%), direct evidence its explanations are not read from the image; its yes/no AUROC barely moves (0.671→0.648), so it relies on colour/size cues. MedGemma's diagnosis responds to the image (AUROC 0.706→0.517) but 62% of its features stay the same. |
 | 2026-10-17 22:30 | **First manuscript draft** (`paper/manuscript.docx`, CIBM format): abstract, highlights, intro, related work, methods, 4 result sections, discussion, limitations, conclusions; 4 tables, 4 figures generated from results; 32 references marked for verification. Draft kept out of the public repo. |
+| 2026-12-20 | **Systematic review (stage 1 of proposal rewrite) complete.** 4 databases, 1,616 unique records, dual open-LLM screening (κ 0.23, adjudicated by Claude), 961 included (776 primary, 185 reviews). Key gaps: 0/21 RAG dermatology systems have a user study; 7/170 VLM studies test image removal; 1/51 patient-information chatbot studies involve real patients; 95/125 classifier studies use only HAM/ISIC/PH2. Closest prior work: arXiv 2026 "Medical VLMs underutilize their vision encoders". Output: `docs/sr/synthesis.md`. |

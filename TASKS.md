@@ -101,3 +101,14 @@ Tick items as they're done (`[~]` = partly done). Updated 2026-10-16 22:32. The 
 - [ ] CLAIM / TRIPOD+AI checklist (supplementary)
 - [ ] Release code, splits, prompts
 - [ ] Submit (first target: Computers in Biology and Medicine or IEEE JBHI)
+
+## Phase 5: Proposal rewrite (Dec 2026)
+- [x] Systematic review protocol (`docs/sr_protocol.md`)
+- [x] Search: PubMed, Europe PMC, arXiv, OpenAlex (1,616 unique records)
+- [x] Dual open-LLM title/abstract screening + adjudication + eligibility (961 included)
+- [x] Keyword extraction + synthesis + gaps table (`docs/sr/synthesis.md`)
+- [ ] Human audit of 10% of screening decisions (you) before publishing the review itself
+- [ ] Read full text of the JAAD 2026 open-source VLM melanoma study (abstract unavailable)
+- [ ] Proposal draft (academic-paper plan mode)
+- [ ] Three rounds of simulated Q1 review + revision
+- [ ] Proposal .docx with research plan
