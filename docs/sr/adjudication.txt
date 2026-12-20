@@ -1,0 +1,15 @@
+# Adjudication of screener conflicts (Claude, title + publication type, abstract where needed).
+# Rule A (468 records): conflict only on study type, Qwen "primary" vs MedGemma "other" -> include.
+#   Spot check of 25 random cases: >= 21 were primary studies, so MedGemma's "other" label is unreliable.
+#   Segmentation-only and image-generation papers among them are removed by the E3b eligibility rule.
+# Rule B (110 records): decided individually below. inc = go to eligibility; codes as protocol (+E3b).
+R0004 E3b;R0010 E3b;R0015 E1;R0016 E3;R0020 E1;R0026 inc;R0040 E2;R0045 inc;R0072 E3;R0079 inc;R0144 inc;R0225 inc
+R0229 inc;R0234 E3;R0235 inc;R0286 E1;R0325 E1;R0429 inc;R0443 inc;R0449 inc;R0519 inc;R0528 inc;R0650 E1;R0660 inc
+R0682 E3;R0687 E6;R0793 E3b;R0819 inc;R0833 E1;R0873 inc;R0888 E2;R0898 E1;R0900 E1;R0925 E3;R0929 E2;R0934 E3
+R0956 E3;R0971 E1;R0986 E1;R1005 E2;R1017 E3;R1018 E1;R1026 inc;R1039 E1;R1044 E1;R1059 E1;R1060 E3;R1081 E1
+R1083 E1;R1097 E1;R1103 E1;R1121 inc;R1127 inc;R1158 E1;R1190 inc;R1208 inc;R1233 inc;R1271 inc;R1283 inc;R1354 E2
+R1369 E2;R1372 E3b;R1379 inc;R1384 E1;R1388 E1;R1394 inc;R1401 inc;R1408 inc;R1410 E3b;R1411 inc;R1422 inc;R1423 inc
+R1424 inc;R1425 inc;R1427 E1;R1437 inc;R1438 E3;R1441 inc;R1446 inc;R1448 inc;R1461 E1;R1469 inc;R1473 inc;R1478 E1
+R1480 inc;R1494 inc;R1498 E3b;R1500 inc;R1508 inc;R1520 inc;R1521 inc;R1535 inc;R1537 E1;R1538 inc;R1552 inc;R1557 E3
+R1564 E3;R1570 E3;R1571 E3;R1576 E3;R1580 inc;R1582 inc;R1584 E1;R1589 E3b;R1592 E1;R1594 inc;R1601 E5;R1607 E3
+R1610 E4;R1612 E2

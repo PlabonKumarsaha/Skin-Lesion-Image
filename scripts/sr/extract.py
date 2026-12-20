@@ -85,6 +85,8 @@ def main():
         if da == db:
             code = "none" if da == "include" else (b["code"] if b["code"] == a["code"] else f"{a['code']}/{b['code']}")
             ta[rid] = (da, code, "agree")
+        elif da == "include" and a["reason"].split()[:3] == b["reason"].split()[:3] and a["reason"] != b["reason"]:
+            ta[rid] = ("include", "none", "rule_A_type_only")  # see adjudication.txt, Rule A
         elif rid in adj:
             ta[rid] = ("include" if adj[rid] == "inc" else "exclude", adj[rid], "adjudicated")
         else:

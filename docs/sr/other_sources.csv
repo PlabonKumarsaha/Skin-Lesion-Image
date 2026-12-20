@@ -1,0 +1,17 @@
+doi,first_author,year,title,venue,reason
+10.1038/nature21056,Esteva,2017,Dermatologist-level classification of skin cancer with deep neural networks,Nature,landmark CNN (stream B context)
+10.1093/annonc/mdy166,Haenssle,2018,Man against machine: diagnostic performance of a deep learning CNN for dermoscopic melanoma recognition,Annals of Oncology,CNN vs dermatologists
+10.1016/S1470-2045(19)30333-X,Tschandl,2019,Comparison of the accuracy of human readers versus machine-learning algorithms for pigmented skin lesion classification,Lancet Oncology,ISIC 2018 reader study
+10.1038/s41591-020-0942-0,Tschandl,2020,Human-computer collaboration for skin cancer recognition,Nature Medicine,human-AI interaction (RQ4) missed by search
+10.1038/s41591-020-0842-3,Liu,2020,A deep learning system for differential diagnosis of skin diseases,Nature Medicine,differential diagnosis on clinical photos
+10.1001/jamadermatol.2019.1735,Winkler,2019,Association between surgical skin markings in dermoscopic images and diagnostic performance of a deep learning CNN,JAMA Dermatology,shortcut learning
+10.1038/s41591-024-02887-x,Kim,2024,Transparent medical image AI via an image-text foundation model grounded in medical literature (MONET),Nature Medicine,concept foundation model; title lacks skin terms
+10.1001/jamadermatol.2021.4915,Daneshjou,2022,Checklist for Evaluation of Image-Based AI Reports in Dermatology (CLEAR Derm),JAMA Dermatology,reporting standard
+10.1001/jamanetworkopen.2024.46615,Ward,2024,Creating an empirical dermatology dataset through crowdsourcing with web search advertisements (SCIN),JAMA Network Open,dataset (RQ5)
+10.1038/sdata.2018.161,Tschandl,2018,The HAM10000 dataset,Scientific Data,dataset (RQ5)
+10.1038/s41597-024-03387-w,Hernandez-Perez,2024,BCN20000: Dermoscopic lesions in the wild,Scientific Data,dataset (RQ5)
+10.1016/j.dib.2020.106221,Pacheco,2020,PAD-UFES-20: a skin lesion dataset of patient data and smartphone clinical images,Data in Brief,dataset (RQ5)
+10.1109/JBHI.2018.2824327,Kawahara,2019,Seven-point checklist and skin lesion classification using multitask multimodal neural nets (Derm7pt),IEEE JBHI,dataset + concepts (RQ2/RQ5)
+10.1038/s41467-023-43095-4,Chanda,2024,Dermatologist-like explainable AI enhances trust and confidence in diagnosing melanoma,Nature Communications,XAI user study (RQ2/RQ4)
+10.1038/s41551-023-01160-9,DeGrave,2023,Auditing the inference processes of medical-image classifiers by leveraging generative AI and physician expertise,Nature Biomedical Engineering,explanation auditing (RQ2)
+10.1038/s41591-023-02475-5,Barata,2023,A reinforcement learning model for AI-based decision support in skin cancer,Nature Medicine,decision support with clinicians (RQ4)
