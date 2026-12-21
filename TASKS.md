@@ -109,6 +109,10 @@ Tick items as they're done (`[~]` = partly done). Updated 2026-10-16 22:32. The 
 - [x] Keyword extraction + synthesis + gaps table (`docs/sr/synthesis.md`)
 - [ ] Human audit of 10% of screening decisions (you) before publishing the review itself
 - [ ] Read full text of the JAAD 2026 open-source VLM melanoma study (abstract unavailable)
-- [ ] Proposal draft (academic-paper plan mode)
-- [ ] Three rounds of simulated Q1 review + revision
-- [ ] Proposal .docx with research plan
+- [x] Proposal draft (academic-paper plan mode): "See, Show, Say" assistant (`docs/proposal/`, local only)
+- [x] Three rounds of simulated Q1 review + revision (`docs/proposal/review_log.md`)
+- [x] Proposal .docx with research plan (`docs/proposal/Research_Proposal_See_Show_Say.docx`, built by `scripts/build_proposal_docx.py`)
+- [ ] Recruit a dermatologist co-investigator + 2 for the reference panel (you)
+- [ ] Ethics application (you, with your university)
+- [ ] Confirm licences: ISIC 2020, SCIN, Fitzpatrick17k
+- [ ] Complete author initials for Liu 2026, Sollis 2026, Xu 2026 (Nat Med) references

@@ -42,3 +42,6 @@ docs/sr/records_raw.csv
 docs/sr/records.csv
 docs/sr/conflicts.csv
 docs/sr/screen_ta_*.jsonl
+
+# Proposal drafts stay private until submission
+docs/proposal/
